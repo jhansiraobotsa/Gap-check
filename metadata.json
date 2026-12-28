@@ -1,0 +1,6 @@
+{
+  "name": "GapCheck Agents",
+  "description": "Find what is missing, before it costs you. Multi-agent Gemini 4 document verification for procedures and AI search readiness.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

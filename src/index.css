@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-gc-blue: #1a73e8;
+  --color-gc-blue-dark: #1557b0;
+  --color-gc-blue-soft: #e8f0fe;
+  --color-gc-red: #ea4335;
+  --color-gc-red-dark: #c5221f;
+  --color-gc-red-soft: #fce8e6;
+  --color-gc-green: #34a853;
+  --color-gc-green-dark: #137333;
+  --color-gc-green-soft: #e6f4ea;
+  --color-gc-yellow: #fbbc04;
+  --color-gc-yellow-dark: #a05a00;
+  --color-gc-yellow-soft: #fef7e0;
+  --color-gc-ink: #202124;
+  --color-gc-muted: #5f6368;
+  --color-gc-border: #dadce0;
+  --color-gc-surface: #f8f9fa;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #202124;
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Smooth Material-style 200-300ms animations */
+@keyframes gc-slide-open {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px) scaleY(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+@keyframes gc-drawer-in {
+  0% {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes gc-fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gc-pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(26, 115, 232, 0.35);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(26, 115, 232, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(26, 115, 232, 0);
+  }
+}
+
+.animate-gc-slide-open {
+  transform-origin: top center;
+  animation: gc-slide-open 280ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-gc-drawer-in {
+  animation: gc-drawer-in 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-gc-fade-up {
+  animation: gc-fade-up 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-gc-pulse-ring {
+  animation: gc-pulse-ring 1.6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gc-slide-open,
+  .animate-gc-drawer-in,
+  .animate-gc-fade-up,
+  .animate-gc-pulse-ring {
+    animation: none;
+  }
+}
