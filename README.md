@@ -6,7 +6,7 @@ Find what is missing, before it costs you.
 
 **Live on Cloud Run:** [https://gapcheck-agents-397175824882.asia-south1.run.app](https://gapcheck-agents-397175824882.asia-south1.run.app)
 
-**Demo video (2 min 35 s):** [media/GapCheck-demo.mp4](https://github.com/jhansiraobotsa/Gap-check/raw/main/media/GapCheck-demo.mp4)
+**Demo video (2 min 35 s):** [https://jhansiraobotsa.github.io/Gap-check/](https://jhansiraobotsa.github.io/Gap-check/)
 
 ## The Problem and the Two Modes
 
