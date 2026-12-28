@@ -4,6 +4,8 @@ Find what is missing, before it costs you.
 
 **Live demo:** [https://gapcheck-agents.ai.studio/](https://gapcheck-agents.ai.studio/)
 
+**Live on Cloud Run:** [https://gapcheck-agents-397175824882.asia-south1.run.app](https://gapcheck-agents-397175824882.asia-south1.run.app)
+
 ## The Problem and the Two Modes
 
 Missing information is expensive in two very different ways:
